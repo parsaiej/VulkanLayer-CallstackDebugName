@@ -1,0 +1,15 @@
+{
+  "file_format_version" : "1.0.0",
+  "layer" : {
+    "name": "VK_LAYER_CallstackDebugName",
+    "type": "GLOBAL",
+    "library_path": ".\\build\\CallstackDebugName.dll",
+    "api_version": "1.0.0",
+    "implementation_version": "1",
+    "description": "Inserts back traces for vulkan object names.",
+    "functions": {
+      "vkGetInstanceProcAddr": "GetInstanceProcAddr",
+      "vkGetDeviceProcAddr": "GetDeviceProcAddr"
+    }
+  }
+}
